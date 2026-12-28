@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { VibeGuard } from "./projects/VibeGuard";
 import { HireVault } from "./projects/HireVault";
 import { HeroSync } from "./projects/HeroSync";
 
@@ -21,6 +22,15 @@ export function ProjectSection() {
       </motion.div>
 
       <div className="flex flex-col gap-24">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+        >
+          <VibeGuard />
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
