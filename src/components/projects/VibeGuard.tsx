@@ -203,7 +203,7 @@ export function VibeGuard() {
             View Repository
           </a>
           <a
-            href="https://vibe-guard-delta.vercel.app"
+            href="https://vibeguard-sec.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold text-brand-dark bg-accent hover:bg-accent/90 rounded-lg transition-all"
